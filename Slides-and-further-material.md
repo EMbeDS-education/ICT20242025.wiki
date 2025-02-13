@@ -1,9 +1,9 @@
 
 1. __Database Introduction & Relational Model__
     - Slides:
-       - Database Introduction
-       - Introduction to DBeaver tool for creating/querying DBs
-       - Relational Model
+       - [Database Introduction](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/A.Introduction.pdf)
+       - [Introduction to DBeaver tool for creating/querying DBs](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/0.Tool_DBeaver.pdf)
+       - [Relational Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/B.ModelloRelazionale.pdf)
 1. __Conceptual Model & Logical Model__
     - Slides:
       - Conceptual Model
