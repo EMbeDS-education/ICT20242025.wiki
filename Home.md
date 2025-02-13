@@ -56,7 +56,7 @@ Lectures are of three types:
 #	Evaluation method
 Students need to produce a project composed of three parts, one per group of topics above. The first is about generation, population and querying of a data base. The second is about generation, and querying of a data warehouse for answering to some business questions. An exercise on graph data bases. Students will get an evaluation for each part and the average of the grades will produce the final grade. 
 
-# Teaching Material:
+# Teaching Material
 -	Slides
 -	[Databases essentials - Antonio Albano](https://github.com/EMbeDS-education/ICT20242025/raw/main/bookdb.pdf)
 -	A First Course in Database Systems, JefferyD. Ullman and Jennifer Widom 
