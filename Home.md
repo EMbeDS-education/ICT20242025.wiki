@@ -49,12 +49,15 @@ __A glimpse on Graph Data Bases__
 No specific prerequisites are required. 
 
 #	Teaching method
-Lectures are of three types: i) traditional lectures, where the lecturer presents topics ii) tutorials, where students can verify, supported by lecturer, their understanding of topics through exercises iii) hands-on activities where students use tools for business intelligence and data management.
+Lectures are of three types: 
+- i) traditional lectures, where the lecturer presents topics 
+- ii) tutorials, where students can verify, supported by lecturer, their understanding of topics through exercises 
+- iii) hands-on activities where students use tools for business intelligence and data management.
 
 #	Evaluation method
 Students need to produce a project composed of three parts, one per group of topics above. The first is about generation, population and querying of a data base. The second is about generation, and querying of a data warehouse for answering to some business questions. An exercise on graph data bases. Students will get an evaluation for each part and the average of the grades will produce the final grade. 
 
-Teaching Material:
+#Teaching Material:
 -	Slides
 -	Databases essentials - Antonio Albano  
 -	A First Course in Database Systems, JefferyD. Ullman and Jennifer Widom 
