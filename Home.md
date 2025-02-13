@@ -1,4 +1,4 @@
-This is the home page of the course __ICT: Business intelligence & CRM__, part of the Master of Science in Innovation Management – MAIN
+This is the home page of the course __ICT: Business intelligence & CRM__, Master of Science in Innovation Management – MAIN
 Academic year 2024/25.
 
 The course spans from database theory, data-warehouses and graph databases.
