@@ -4,10 +4,10 @@ Academic year 2024/25.
 The course is 36h long, starting on 17/02/2025, and ending on 03/04/2025. 
 It spans from database theory, data-warehouses and graph databases.
 
-Lecturers:
-- Andrea Vandin andrea.vandin@santannapisa.it
-- Paolo Ferragina paolo.ferragina@santannapisa.it
-- Anna Monreale anna.monreale@unipi.it
+__Lecturers:__
+- Andrea Vandin: andrea.vandin@santannapisa.it
+- Paolo Ferragina: paolo.ferragina@santannapisa.it
+- Anna Monreale: anna.monreale@unipi.it
 
 
 
