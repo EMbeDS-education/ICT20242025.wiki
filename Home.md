@@ -1,6 +1,8 @@
 This is the home page of the course __ICT: Business intelligence & CRM__, part of the Master of Science in Innovation Management – MAIN
 Academic year 2024/25.
 
+The course is 36h long spanning from database theory, data-warehouses and graph databases.
+
 Lecturers:
 - Andrea Vandin andrea.vandin@santannapisa.it
 - Paolo Ferragina paolo.ferragina@santannapisa.it
@@ -8,5 +10,50 @@ Lecturers:
 
 
 
+# Content of the course, objectives and list of topics 
 
+##	Contents 
+The module shows technologies and systems for accessing, managing and analysing data for decision support. Technologies and analysis of problems are shown using examples and case studies. The student will acquire skills on the main technologies for data management and business intelligence, including data warehouse. The course first introduces the principles of Relational Data Bases and then presents the principles of Decision Support Data Bases. The course concludes presenting Graph Data Bases, an alternative approach to classic Relational Data Bases, which deploy a graph-based structure to model data and their relations, and which use a query language oriented to graph-based discovery and extraction of information.
 
+##	Objectives
+
+DBMSs are used in most organizations to safely store and efficiently manipulate many kinds of information. This teaching module will present the main features of DBMSs. In particular, the student will acquire knowledge and skills on: the DBMS functionalities, the design of a database, the relational data model, the use of SQL to query a database. This module also presents methodologies and tools for accessing, managing and analysing big data for decision support. In particular, it presents the approach that involves the design and implementation of specific databases, the data warehouse, to produce synthetic data interactively. The course will also provide an overview of Graph Data Bases: principles, structure and query language.
+
+##	List of topics
+
+__Principles of Relational Data Bases__
+-	Introduction to DBMS
+-	Conceptual Modeling of Data Bases
+-	Logical Design of Data Bases
+-	SQL Language
+-	Tool: Microsoft SQL Server (or similar)
+
+__Principles of Decision Support Data Bases__
+-	Decision Support Systems
+-	Data Warehouse: Conceptual Modeling
+-	Logical Modeling for Data Warehouse
+-	Case Studies for Data Warehouse
+-	Analytical SQL 
+-	Tools: Microsoft SQL Server (or similar)
+
+__A glimpse on Graph Data Bases__
+•	Introduction to Graphs: definition, properties and implementation
+•	Graph Data Bases (GDB): modeling, principles, and structure.
+•	An example of GDB query language: Cypher
+•	Hands-on with a Graph DB: Neo4J 
+
+#	Prerequisite
+     No specific prerequisites are required. 
+
+#	Teaching method
+Lectures are of three types: i) traditional lectures, where the lecturer presents topics ii) tutorials, where students can verify, supported by lecturer, their understanding of topics through exercises iii) hands-on activities where students use tools for business intelligence and data management.
+
+3	Evaluation method
+Students need to produce a project composed of three parts, one per group of topics above. The first is about generation, population and querying of a data base. The second is about generation, and querying of a data warehouse for answering to some business questions. An exercise on graph data bases. Students will get an evaluation for each part and the average of the grades will produce the final grade. 
+
+Teaching Material:
+-	Slides
+-	Databases essentials - Antonio Albano  
+-	A First Course in Database Systems, JefferyD. Ullman and Jennifer Widom 
+-	Decision Support Databases Essentials - Antonio Albano  
+- Additional readings and materials will be proposed during the course.
