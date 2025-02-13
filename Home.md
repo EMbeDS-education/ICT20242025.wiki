@@ -46,7 +46,7 @@ __A glimpse on Graph Data Bases__
 •	Hands-on with a Graph DB: Neo4J 
 
 #	Prerequisite
-     No specific prerequisites are required. 
+No specific prerequisites are required. 
 
 #	Teaching method
 Lectures are of three types: i) traditional lectures, where the lecturer presents topics ii) tutorials, where students can verify, supported by lecturer, their understanding of topics through exercises iii) hands-on activities where students use tools for business intelligence and data management.
