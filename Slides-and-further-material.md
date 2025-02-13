@@ -6,8 +6,8 @@
        - [Relational Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/B.ModelloRelazionale.pdf)
 1. __Conceptual Model & Logical Model__
     - Slides:
-      - Conceptual Model
-      - Logical Model
+      - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/C.ConceptualModel.pdf)
+      - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/D.LogicalModel.pdf)
       - Recap: 4 slides on Conceptual and Logical modeling
     - Exercises and homeworks
       - Exercises in class: conceptual model of University DB, Ex1, Ex2
