@@ -1,10 +1,10 @@
 
-1. Database Introduction & Relational Model
+1. __Database Introduction & Relational Model__
     - Slides:
        - Database Introduction
        - Introduction to DBeaver tool for creating/querying DBs
        - Relational Model
-1. Conceptual Model & Logical Model
+1. __Conceptual Model & Logical Model__
     - Slides:
       - Conceptual Model
       - Logical Model
@@ -13,13 +13,13 @@
       - Exercises in class: conceptual model of University DB, Ex1, Ex2
       - Exercises in class: logical model of University DB, Ex1, Ex2
       - Exercises: Homeworks - Conceptual Modeling
-1. SQL - Basic concepts
+1. __SQL - Basic concepts__
     - Slides:
       - SQL - Basic concepts
     - Exercises in class:
       - ...
       - ... 
-1. Join, Nested Queries & Views
+1. __Join, Nested Queries & Views__
     - Slides:
       - More on Join
       - Nested queries & Views
