@@ -23,14 +23,14 @@ DBMSs are used in most organizations to safely store and efficiently manipulate 
 
 ##	List of topics
 
-Part 1: __Principles of Relational Data Bases (Andrea Vandin)__
+__Part 1: Principles of Relational Data Bases (Andrea Vandin)__
 -	Introduction to DBMS
 -	Conceptual Modeling of Data Bases
 -	Logical Design of Data Bases
 -	SQL Language
 -	Tool: Microsoft SQL Server (or similar) in DBeaver
 
-Part 2: __Principles of Decision Support Data Bases (Anna Monreale)__
+__Part 2: Principles of Decision Support Data Bases (Anna Monreale)__
 -	Decision Support Systems
 -	Data Warehouse: Conceptual Modeling
 -	Logical Modeling for Data Warehouse
@@ -38,7 +38,7 @@ Part 2: __Principles of Decision Support Data Bases (Anna Monreale)__
 -	Analytical SQL 
 -	Tools: Microsoft SQL Server (or similar) in DBeaver
 
-Part 3: __A glimpse on Graph Data Bases (Paolo Ferragina)__
+__Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)__
 -	Introduction to Graphs: definition, properties and implementation
 -	Graph Data Bases (GDB): modeling, principles, and structure.
 -	An example of GDB query language: Cypher
