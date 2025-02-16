@@ -65,3 +65,4 @@ Students need to produce a project composed of three parts, one per group of top
 
 # Software
 - [DBeaver](https://dbeaver.io/)
+  - Community version, which is free, open source, multi-platform
