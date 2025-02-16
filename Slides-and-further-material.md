@@ -4,9 +4,15 @@
        - [Database Introduction](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/A.Introduction.pdf)
        - [Introduction to DBeaver tool for creating/querying DBs](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/0.Tool_DBeaver.pdf)
        - [Relational Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/B.ModelloRelazionale.pdf)
-1. __Conceptual Model & Logical Model__
+1. __Conceptual Model__
     - Slides:
       - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/C.ConceptualModel.pdf)
+    - Exercises and homeworks
+      - Exercises in class: conceptual model of University DB, Ex1, Ex2
+      - Exercises in class: logical model of University DB, Ex1, Ex2
+      - Exercises: Homeworks - Conceptual Modeling
+1. __Logical Model__
+    - Slides:
       - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/D.LogicalModel.pdf)
       - [Recap: 4 slides on Conceptual and Logical modeling](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/extraToPrint/4SlidesConceptualLogical.pdf)
     - Exercises and homeworks
