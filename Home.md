@@ -4,9 +4,9 @@ academic year 2024/25.
 The course spans from database theory, data-warehouses and graph databases.
 
 __Lecturers:__<br/>
-Andrea Vandin: andrea.vandin@santannapisa.it<br/>
-Paolo Ferragina: paolo.ferragina@santannapisa.it<br/>
-Anna Monreale: anna.monreale@unipi.it<br/>
+- Andrea Vandin: andrea.vandin@santannapisa.it<br/>
+- Paolo Ferragina: paolo.ferragina@santannapisa.it<br/>
+- Anna Monreale: anna.monreale@unipi.it<br/>
 
 __Language:__ English
 
