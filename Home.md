@@ -62,3 +62,6 @@ Students need to produce a project composed of three parts, one per group of top
 -	A First Course in Database Systems, JefferyD. Ullman and Jennifer Widom 
 -	[Decision Support Databases Essentials - Antonio Albano](https://github.com/EMbeDS-education/ICT20242025/raw/main/bookdw.pdf)
 - Additional readings and materials will be proposed during the course.
+
+# Software
+- [DBeaver](https://dbeaver.io/)
