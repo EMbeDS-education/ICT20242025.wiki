@@ -4,6 +4,8 @@
        - [Database Introduction](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/A.Introduction.pdf)
        - [Introduction to DBeaver tool for creating/querying DBs](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/0.Tool_DBeaver.pdf)
        - [Relational Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/B.ModelloRelazionale.pdf)
+    - SQL Examples:
+       - [Create tables](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/createTables.txt)
 1. __Conceptual Model__
     - Slides:
       - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/C.ConceptualModel.pdf)
