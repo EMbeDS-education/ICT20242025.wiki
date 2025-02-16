@@ -28,7 +28,7 @@ __Principles of Relational Data Bases (Andrea Vandin)__
 -	Conceptual Modeling of Data Bases
 -	Logical Design of Data Bases
 -	SQL Language
--	Tool: Microsoft SQL Server (or similar)
+-	Tool: Microsoft SQL Server (or similar) in DBeaver
 
 __Principles of Decision Support Data Bases (Anna Monreale)__
 -	Decision Support Systems
@@ -36,7 +36,7 @@ __Principles of Decision Support Data Bases (Anna Monreale)__
 -	Logical Modeling for Data Warehouse
 -	Case Studies for Data Warehouse
 -	Analytical SQL 
--	Tools: Microsoft SQL Server (or similar)
+-	Tools: Microsoft SQL Server (or similar) in DBeaver
 
 __A glimpse on Graph Data Bases (Paolo Ferragina)__
 -	Introduction to Graphs: definition, properties and implementation
