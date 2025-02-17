@@ -1,3 +1,6 @@
+> The first two classes will also be streamed on webex
+> - https://santannapisa.webex.com/meet/a.vandin
+
 This is the home page of the course __ICT: Business intelligence & CRM__, Master of Science in Innovation Management – MAIN,
 academic year 2024/25.
 
