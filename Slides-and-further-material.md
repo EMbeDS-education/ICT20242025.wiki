@@ -14,7 +14,7 @@
     - Slides:
       - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/C.ConceptualModel.pdf)
     - Exercises and homeworks
-      - Exercises in class: conceptual model of University DB, Ex1, Ex2
+      - [Exercises in class: conceptual model of University DB, Ex1, Ex2](https://docs.google.com/presentation/d/16ysjK0KGjuWAp4al2Ng0mqK_ZBmfcKsSjCvIzqn1Zms/edit#slide=id.p)
       - Exercises in class: logical model of University DB, Ex1, Ex2
       - Exercises: Homeworks - Conceptual Modeling
 1. __Logical Model__
