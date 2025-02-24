@@ -1,6 +1,10 @@
 ---
 - [Assignment](https://github.com/EMbeDS-education/ICT20242025/raw/main/Ex-Conceptual-design.pdf), deadline 22/05/25
 - Final project, deadline 22/05/25
+
+Alternative tools to make conceptual/logical models
+- https://dbdiagram.io/
+- https://creately.com/diagram-type/database-design/
 ---
 
 1. __Database Introduction & Relational Model__
