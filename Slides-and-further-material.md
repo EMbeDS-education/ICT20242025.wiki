@@ -13,7 +13,7 @@ Alternative tools to make conceptual/logical models
        - [Introduction to DBeaver tool for creating/querying DBs](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/0.Tool_DBeaver.pdf)
        - [Relational Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/B.ModelloRelazionale.pdf)
     - SQL Examples:
-       - [Create tables](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/createTables.txt)
+       - [Create tables](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/00_queriesLocalUniversity_createTables.sql)
 1. __Conceptual Model__
     - Slides:
       - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/C.ConceptualModel.pdf)
@@ -31,10 +31,13 @@ Alternative tools to make conceptual/logical models
       - Exercises: Homeworks - Conceptual Modeling
 1. __SQL - Basic concepts__
     - Slides:
-      - SQL - Basic concepts
+      - [SQL - Basic concepts](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/E.SQL-ConcettiBase.pdf)
     - Exercises in class:
-      - ...
-      - ... 
+      - Local university DB
+        - [Create tables](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/00_queriesLocalUniversity_createTables.sql) (same as class 1)
+        - [Add rows](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/01_queriesLocalUniversity_addRows.sql)
+        - [Simple queries](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/02_queriesLocalUniversity_SimpleQueries.sql)
+
 1. __Join, Nested Queries & Views__
     - Slides:
       - More on Join
