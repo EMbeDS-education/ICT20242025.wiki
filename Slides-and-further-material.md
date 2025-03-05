@@ -32,6 +32,7 @@ Alternative tools to make conceptual/logical models
 1. __SQL - Basic concepts__
     - Slides:
       - [SQL - Basic concepts](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/E.SQL-ConcettiBase.pdf)
+      - [SQL - Outer join](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/F.SQL-OuterJoin.pdf)
     - Exercises in class:
       - Local university DB
         - [Create tables](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/00_queriesLocalUniversity_createTables.sql) (same as class 1)
