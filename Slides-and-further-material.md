@@ -38,7 +38,7 @@ Alternative tools to make conceptual/logical models
       - Local university DB
         - [Create tables](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/00_queriesLocalUniversity_createTables.sql) (same as class 1)
         - [Add rows](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/01_queriesLocalUniversity_addRows.sql)
-        - [Simple queries](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/02_queriesLocalUniversity_SimpleQueries.sql)
+        - [Simple queries and Join](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/02_queriesLocalUniversity_SimpleQueries.sql)
         - [Group by](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/02_queriesLocalUniversity_GroupBy.sql)
         - [Outer join](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/02_queriesLocalUniversity_OuterJoin.sql)
       - Local music
