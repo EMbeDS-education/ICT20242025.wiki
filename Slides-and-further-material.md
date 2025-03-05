@@ -29,7 +29,7 @@ Alternative tools to make conceptual/logical models
       - Exercises in class: conceptual model of University DB, Ex1, Ex2
       - Exercises in class: logical model of University DB, Ex1, Ex2
       - Exercises: Homeworks - Conceptual Modeling
-1. __SQL - Basic concepts__
+1. __SQL - Basic concepts, more on Join, Nested Queries & Views__
     - Slides:
       - [SQL - Basic concepts](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/E.SQL-ConcettiBase.pdf)
       - [SQL - Outer join](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/F.SQL-OuterJoin.pdf)
@@ -45,10 +45,7 @@ Alternative tools to make conceptual/logical models
         - [Complex](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/03_queriesLocalMusic_Complex.sql)
 
 
-1. __Join, Nested Queries & Views__
-    - Slides:
-      - More on Join
-      - Nested queries & Views
+
 
 
 
