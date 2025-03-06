@@ -31,7 +31,7 @@ Alternative tools to make conceptual/logical models
       - Exercises: Homeworks - Conceptual Modeling
 1. __SQL - Basic concepts, more on Join, Nested Queries & Views__
     - Slides:
-      - [SQL - Basic concepts, join, groupby](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/E.SQL-ConcettiBase.pdf)
+      - [SQL - Basic concepts, join, set operations, groupby](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/E.SQL-ConcettiBase.pdf)
       - [SQL - Outer join](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/F.SQL-OuterJoin.pdf)
       - [SQL - Nested queries, views](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/6.NestedQueries-Views.pdf)
     - Exercises in class:
