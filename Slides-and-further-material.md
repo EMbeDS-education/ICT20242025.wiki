@@ -43,7 +43,7 @@ Alternative tools to make conceptual/logical models
         - [Outer join](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/02_queriesLocalUniversity_OuterJoin.sql)
       - Local music
         - [Simple](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/03_queriesLocalMusic_Simple.sql)
-        - [Complex](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/03_queriesLocalMusic_Complex.sql)
+        - [Complex](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/03_queriesLocalMusic_GroupBy.sql)
 
 
 
