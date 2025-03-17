@@ -7,6 +7,9 @@ Alternative tools to make conceptual/logical models
 - https://creately.com/diagram-type/database-design/
 ---
 
+# Part 1: Principles of Relational Data Bases (Andrea Vandin)
+
+
 1. __Database Introduction & Relational Model__
     - Slides:
        - [Database Introduction](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/A.Introduction.pdf)
@@ -46,6 +49,20 @@ Alternative tools to make conceptual/logical models
         - [Group by](https://github.com/EMbeDS-education/ICT20242025/raw/main/sql/03_queriesLocalMusic_GroupBy.sql)
 
 
+---
+
+Part 2: Principles of Decision Support Data Bases (Anna Monreale)
+
+1. __Conceptual Model__
+    - Slides:
+      - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWConcept.pdf)
+    - Exercises and homeworks
+      - ...
+1. __Logical Model__
+    - Slides:
+      - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWLogical.pdf)
+    - Exercises and homeworks
+      - ...
 
 
 
