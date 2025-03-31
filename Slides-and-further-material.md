@@ -1,6 +1,7 @@
 ---
 - [Assignment](https://github.com/EMbeDS-education/ICT20242025/raw/main/Ex-Conceptual-design.pdf), deadline 22/05/25
 - Final project, deadline 22/05/25
+  - See the main page for further info!
 
 Alternative tools to make conceptual/logical models
 - https://dbdiagram.io/
