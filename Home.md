@@ -1,6 +1,7 @@
 > __Exam submissions__
-> - [Assignment on conceputal model](https://github.com/EMbeDS-education/ICT20242025/raw/main/Ex-Conceptual-design.pdf)
-> - [Final project](https://github.com/EMbeDS-education/ICT20242025/raw/main/Exam-MAIN-2024-25.pdf)
+> - Text
+>   - [Assignment on conceputal model](https://github.com/EMbeDS-education/ICT20242025/raw/main/Ex-Conceptual-design.pdf)
+>   - [Final project](https://github.com/EMbeDS-education/ICT20242025/raw/main/Exam-MAIN-2024-25.pdf)
 > - [Shared folder where to submit your assignment and final project](https://alumnisssup-my.sharepoint.com/:f:/g/personal/andrea_vandin_santannapisa_it/EvxryUCXArdFuTdQk8tevq4B9VzkRoRhwY8tBQ1xybB66A?e=htFDdh)
 > - Deadline for both: 22/05/25
 
