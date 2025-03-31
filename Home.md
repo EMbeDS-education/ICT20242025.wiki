@@ -3,6 +3,8 @@
 > - [Shared folder where to submit your project/homework](https://alumnisssup-my.sharepoint.com/:f:/g/personal/andrea_vandin_santannapisa_it/EvxryUCXArdFuTdQk8tevq4B9VzkRoRhwY8tBQ1xybB66A?e=htFDdh)
 >
 
+---
+
 > The first two classes will also be streamed on webex
 > - https://santannapisa.webex.com/meet/a.vandin
 
