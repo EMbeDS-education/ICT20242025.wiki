@@ -62,8 +62,8 @@ Alternative tools to make conceptual/logical models
 1. __Logical Model__
     - Slides:
       - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWLogical.pdf)
-    - Exercises and homeworks: see Appendix in the book
-      - ...
+    - Exercises and homeworks: see Appendix in the book, Solutios of the appendix it is here and solutions discussed dring the lectures are here 
+     
 
 
 # Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)
