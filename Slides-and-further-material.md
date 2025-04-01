@@ -58,12 +58,11 @@ Alternative tools to make conceptual/logical models
 1. __Conceptual Model__
     - Slides:
       - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWConcept.pdf)
-    - Exercises and homeworks
-      - ...
+    - Exercises and homeworks: see Appendix in the book
 1. __Logical Model__
     - Slides:
       - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWLogical.pdf)
-    - Exercises and homeworks
+    - Exercises and homeworks: see Appendix in the book
       - ...
 
 
