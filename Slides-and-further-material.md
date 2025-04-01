@@ -58,11 +58,11 @@ Alternative tools to make conceptual/logical models
 1. __Conceptual Model__
     - Slides:
       - [Conceptual Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWConcept.pdf)
-    - Exercises and homeworks: see Appendix in the book
+    - Exercises and homeworks: see text of excercises in Appendix of the [book](https://github.com/EMbeDS-education/ICT20242025/blob/main/bookdw.pdf), [Solutions of the appendix's excercises](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/A-dwessentialssolutions.pdf); [solutions discussed during the lectures](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/ICT-modelling.pdf) 
 1. __Logical Model__
     - Slides:
       - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWLogical.pdf)
-    - Exercises and homeworks: see text of excercises in Appendix in the book (https://github.com/EMbeDS-education/ICT20242025/blob/main/bookdw.pdf), Solutions of the appendix's excercises (https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/A-dwessentialssolutions.pdf); solutions discussed during the lectures (https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/ICT-modelling.pdf) 
+    - Exercises and homeworks: see text of excercises in Appendix of the [book](https://github.com/EMbeDS-education/ICT20242025/blob/main/bookdw.pdf), [Solutions of the appendix's excercises](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/A-dwessentialssolutions.pdf); [solutions discussed during the lectures](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/ICT-modelling.pdf) 
      
 
 
