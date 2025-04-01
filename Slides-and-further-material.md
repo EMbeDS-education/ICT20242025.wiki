@@ -69,5 +69,9 @@ Alternative tools to make conceptual/logical models
 
 # Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)
 
-1. [On the nature of Big data](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part3/Lecture_LM_MAIN_Trento.pptx)
+1. [Graphs](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part3/Lecture_LM_MAIN_Trento.pptx): On the nature of Big data, modern applications of graphs, graph's properties and definitions, (strongly) connected components, BFS visit, shortest path. Examples of the presented algorithms.
+
+2. Random walks: definition, examples, matrix2vectore calculation, convergence properties, PageRank, Topic-based Pagerank.
+
+3. Graph DBs: ... 
 
