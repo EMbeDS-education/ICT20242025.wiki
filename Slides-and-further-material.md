@@ -67,6 +67,7 @@ Alternative tools to make conceptual/logical models
     - Slides:
       - [OLAP CUBE and Operators](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-I.OLAP.pdf)
     - Exercises in SQL: [DEMO Analytical SQL](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-I.SQLAn.sql), [Other excercises](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-I.SQLAn.sql) done during the lecture 
+ - Homeworks in ASQL: [text and solutions](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-ASOL-Assignment-AQ.sql)
 
 
 # Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)
