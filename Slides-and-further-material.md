@@ -53,7 +53,7 @@ Alternative tools to make conceptual/logical models
 
 ---
 
-Part 2: Principles of Decision Support Data Bases (Anna Monreale)
+# Part 2: Principles of Decision Support Data Bases (Anna Monreale)
 
 1. __Conceptual Model__
     - Slides:
@@ -67,5 +67,7 @@ Part 2: Principles of Decision Support Data Bases (Anna Monreale)
       - ...
 
 
+# Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)
 
+1. [On the nature of Big data](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part3/Lecture_LM_MAIN_Trento.pptx)
 
