@@ -63,7 +63,10 @@ Alternative tools to make conceptual/logical models
     - Slides:
       - [Logical Model](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part2/DWLogical.pdf)
     - Exercises and homeworks: see text of excercises in Appendix of the [book](https://github.com/EMbeDS-education/ICT20242025/blob/main/bookdw.pdf), [Solutions of the appendix's excercises](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/A-dwessentialssolutions.pdf); [solutions discussed during the lectures](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/ICT-modelling.pdf) 
-     
+1. __Quierying by Analytical SQL __
+    - Slides:
+      - [OLAP CUBE and Operators](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-I.OLAP.pdf)
+    - Exercises in SQL: [DEMO Analytical SQL](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-I.SQLAn.sql), [Other excercises](https://github.com/EMbeDS-education/ICT20242025/blob/main/slides/Part2/2025-I.SQLAn.sql) done during the lecture 
 
 
 # Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)
