@@ -74,7 +74,7 @@ Alternative tools to make conceptual/logical models
 
 1. [Graphs](https://github.com/EMbeDS-education/ICT20242025/raw/main/slides/Part3/Lecture_LM_MAIN_Trento.pptx): On the nature of Big data, modern applications of graphs, graph's properties and definitions, (strongly) connected components, BFS visit, shortest path. Examples of the presented algorithms.
 
-2. Random walks: definition, examples, matrix2vectore calculation, convergence properties, PageRank, Topic-based Pagerank.
+2. [Random walks](https://www.dropbox.com/scl/fi/crus99hfc0r4rgpn8f3jw/Nota-1-e-2-apr-2025.pdf?rlkey=02bht1iie81n1hexmhmjit4h1&dl=0): definition, examples, matrix2vectore calculation, convergence properties, PageRank, Topic-based Pagerank.
 
-3. Graph DBs: ... 
+3. Graph DBs: definition, Neo4J, creation of a graph and its queries ([Python code](https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/notebooks/5_GraphDBs.ipynb), [slides](https://github.com/LorenzoBellomo/InformationRetrieval/blob/main/slides/5.IR-GraphDBs.pdf)). 
 
