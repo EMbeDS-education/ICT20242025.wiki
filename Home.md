@@ -50,7 +50,7 @@ __Part 2: Principles of Decision Support Data Bases (Anna Monreale)__
 -	Analytical SQL 
 -	Tools: Microsoft SQL Server (or similar) in DBeaver
 
-__Part 3: A glimpse on Graph Data Bases (Paolo Ferragina)__
+__Part 3: [A glimpse on Graph Data Bases](https://github.com/EMbeDS-education/ICT20242025/wiki/Slides-and-further-material) (Paolo Ferragina)__
 -	Introduction to Graphs: definition, properties and implementation
 -	Graph Data Bases (GDB): modeling, principles, and structure.
 -	An example of GDB query language: Cypher
